@@ -1,0 +1,63 @@
+//Employee + Department
+
+SELECT
+    e.employee_id,
+    e.employee_name,
+    e.employee_designation,
+    d.dept_name,
+    d.location
+FROM employee e
+INNER JOIN departments d
+ON e.dept_id = d.dept_id;
+
+
+//Employee + Salary
+
+SELECT
+    employee_name,
+    employee_designation,
+    employee_salary
+FROM employee
+ORDER BY employee_salary DESC;
+
+//Department-wise Salary
+SELECT
+    d.dept_name,
+    SUM(e.employee_salary) AS total_salary
+FROM employee e
+INNER JOIN departments d
+ON e.dept_id = d.dept_id
+GROUP BY d.dept_name;
+
+
+//Highest Paid Employee
+
+SELECT
+    employee_name,
+    employee_designation,
+    employee_salary
+FROM employee
+WHERE employee_salary = (
+    SELECT MAX(employee_salary)
+    FROM employee
+);
+
+//Department-wise Average Salary
+SELECT
+    d.dept_name,
+    AVG(e.employee_salary) AS average_salary
+FROM employee e
+INNER JOIN departments d
+ON e.dept_id = d.dept_id
+GROUP BY d.dept_name;
+
+//Employees earning more than average salary
+
+SELECT *
+FROM employee
+WHERE employee_salary > (
+    SELECT AVG(employee_salary)
+    FROM employee
+);
+
+
