@@ -1,0 +1,184 @@
+# DAY 26 — HTTP & WEB FUNDAMENTALS
+## Practical: HTTP Methods Using Postman
+
+### 1. What is Postman?
+
+Postman is an API testing tool used to send HTTP requests to a server and check the server's responses.
+
+**Uses of Postman:**
+- Test APIs.
+- Send HTTP requests.
+- Check server responses.
+- Test GET, POST, PUT, PATCH and DELETE methods.
+- Verify JSON data and HTTP status codes.
+
+### 2. Testing API
+
+For practical purposes, we are using JSONPlaceholder, a free fake REST API.
+
+**Base URL:**
+```text
+https://jsonplaceholder.typicode.com
+```
+
+### 3. HTTP Methods Practical
+
+#### Practical 1: GET Request
+
+**Purpose:** To retrieve or fetch data from the server.
+
+**Method:** GET
+
+**URL:**
+```text
+https://jsonplaceholder.typicode.com/posts
+```
+
+**Steps:**
+1. Open Postman.
+2. Select GET method.
+3. Enter the URL.
+4. Click Send.
+5. Check the response body.
+
+**Expected Status Code:** 200 OK
+
+**To get a single post:**
+```text
+https://jsonplaceholder.typicode.com/posts/1
+```
+
+#### Practical 2: POST Request
+
+**Purpose:** To create a new resource on the server.
+
+**Method:** POST
+
+**URL:**
+```text
+https://jsonplaceholder.typicode.com/posts
+```
+
+**Body → raw → JSON:**
+```json
+{
+    "title": "Java Web Development",
+    "body": "Learning HTTP methods using Postman",
+    "userId": 1
+}
+```
+
+**Steps:**
+1. Select POST method.
+2. Enter the URL.
+3. Open Body.
+4. Select raw and JSON.
+5. Enter the JSON data.
+6. Click Send.
+
+**Expected Status Code:** 201 Created
+
+#### Practical 3: PUT Request
+
+**Purpose:** To update an existing resource completely.
+
+**Method:** PUT
+
+**URL:**
+```text
+https://jsonplaceholder.typicode.com/posts/1
+```
+
+**Body → raw → JSON:**
+```json
+{
+    "id": 1,
+    "title": "Updated Java Title",
+    "body": "Updated complete post data",
+    "userId": 1
+}
+```
+
+**Steps:**
+1. Select PUT method.
+2. Enter the URL.
+3. Open Body → raw → JSON.
+4. Enter updated data.
+5. Click Send.
+
+**Expected Status Code:** 200 OK
+
+#### Practical 4: PATCH Request
+
+**Purpose:** To update only selected fields of an existing resource.
+
+**Method:** PATCH
+
+**URL:**
+```text
+https://jsonplaceholder.typicode.com/posts/1
+```
+
+**Body → raw → JSON:**
+```json
+{
+    "title": "Only Title Updated"
+}
+```
+
+**Steps:**
+1. Select PATCH method.
+2. Enter the URL.
+3. Open Body → raw → JSON.
+4. Enter only the field you want to update.
+5. Click Send.
+
+**Expected Status Code:** 200 OK
+
+#### Practical 5: DELETE Request
+
+**Purpose:** To delete an existing resource.
+
+**Method:** DELETE
+
+**URL:**
+```text
+https://jsonplaceholder.typicode.com/posts/1
+```
+
+**Steps:**
+1. Select DELETE method.
+2. Enter the URL.
+3. Click Send.
+4. Check the server response.
+
+**Expected Status Code:** 200 OK
+
+### 4. HTTP Methods Summary
+
+| HTTP Method | Purpose |
+|---|---|
+| GET | Retrieve data |
+| POST | Create new data |
+| PUT | Complete update |
+| PATCH | Partial update |
+| DELETE | Delete data |
+
+### 5. Important HTTP Status Codes
+
+| Status Code | Meaning |
+|---|---|
+| 200 | OK |
+| 201 | Created |
+| 204 | No Content |
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+
+### 6. Conclusion
+
+In this practical, we learned how to use Postman for API testing. We performed GET, POST, PUT, PATCH and DELETE requests and understood how clients communicate with servers using HTTP methods and JSON data.
+
+**Note:** JSONPlaceholder is a testing API. POST, PUT, PATCH and DELETE responses are simulated and do not permanently modify a real database.
