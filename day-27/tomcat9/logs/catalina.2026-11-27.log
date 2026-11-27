@@ -1,0 +1,96 @@
+27-Nov-2026 09:50:57.839 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.117
+27-Nov-2026 09:50:57.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 18:21:16 UTC
+27-Nov-2026 09:50:57.846 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.117.0
+27-Nov-2026 09:50:57.847 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+27-Nov-2026 09:50:57.847 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Nov-2026 09:50:57.847 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Nov-2026 09:50:57.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\jdk-24
+27-Nov-2026 09:50:57.848 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+27-Nov-2026 09:50:57.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+27-Nov-2026 09:50:57.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 09:50:57.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 09:50:57.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Nov-2026 09:50:57.883 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+27-Nov-2026 09:50:57.883 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+27-Nov-2026 09:50:57.883 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Nov-2026 09:50:57.884 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Nov-2026 09:50:57.885 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Nov-2026 09:50:57.886 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Nov-2026 09:50:57.886 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\alaukikinternship\day-27\loginservlet\tomcat9\conf\logging.properties
+27-Nov-2026 09:50:57.887 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Nov-2026 09:50:57.888 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+27-Nov-2026 09:50:57.888 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+27-Nov-2026 09:50:57.889 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+27-Nov-2026 09:50:57.890 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+27-Nov-2026 09:50:57.890 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 09:50:57.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 09:50:57.891 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\alaukikinternship\day-27\loginservlet\tomcat9\temp
+27-Nov-2026 09:50:57.928 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\jdk-24\bin;C:\gradle-9.3.1\bin;C:\MinGW\bin;C:\graalvm-jdk-21.0.7+8.1\bin;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Git\cmd;E:\nodejs\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\sufiy\AppData\Local\Microsoft\WindowsApps;C:\jdk-24\bin;C:\Users\sufiy\AppData\Local\Programs\Microsoft VS Code\bin;C:\gradle-9.3.1\bin;C:\MinGW\bin;C:\graalvm-jdk-21.0.7+8.1\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.2\bin;C:\Users\sufiy\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\sufiy\AppData\Roaming\npm;.]
+27-Nov-2026 09:50:59.101 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+27-Nov-2026 09:50:59.200 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1890] milliseconds
+27-Nov-2026 09:50:59.350 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Nov-2026 09:50:59.351 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+27-Nov-2026 09:50:59.368 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\docs]
+27-Nov-2026 09:51:00.198 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\docs] has finished in [826] ms
+27-Nov-2026 09:51:00.201 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\examples]
+27-Nov-2026 09:51:03.901 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\examples] has finished in [3,700] ms
+27-Nov-2026 09:51:03.908 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\host-manager]
+27-Nov-2026 09:51:04.087 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\host-manager] has finished in [178] ms
+27-Nov-2026 09:51:04.091 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\manager]
+27-Nov-2026 09:51:04.263 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\manager] has finished in [172] ms
+27-Nov-2026 09:51:04.264 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\ROOT]
+27-Nov-2026 09:51:04.404 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\ROOT] has finished in [140] ms
+27-Nov-2026 09:51:04.421 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+27-Nov-2026 09:51:04.566 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [5359] milliseconds
+27-Nov-2026 09:54:44.743 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\classes]
+27-Nov-2026 09:54:44.904 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\classes] has finished in [161] ms
+27-Nov-2026 09:54:54.919 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\lib]
+27-Nov-2026 09:54:55.018 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\lib] has finished in [99] ms
+27-Nov-2026 11:12:21.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.117
+27-Nov-2026 11:12:21.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Mar 30 2026 18:21:16 UTC
+27-Nov-2026 11:12:21.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.117.0
+27-Nov-2026 11:12:21.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 10
+27-Nov-2026 11:12:21.551 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Nov-2026 11:12:21.551 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Nov-2026 11:12:21.551 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\jdk-24
+27-Nov-2026 11:12:21.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+27-Nov-2026 11:12:21.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+27-Nov-2026 11:12:21.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 11:12:21.553 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 11:12:21.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Nov-2026 11:12:21.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+27-Nov-2026 11:12:21.597 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+27-Nov-2026 11:12:21.598 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Nov-2026 11:12:21.599 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Nov-2026 11:12:21.599 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Nov-2026 11:12:21.600 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Nov-2026 11:12:21.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\alaukikinternship\day-27\loginservlet\tomcat9\conf\logging.properties
+27-Nov-2026 11:12:21.601 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Nov-2026 11:12:21.602 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+27-Nov-2026 11:12:21.603 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+27-Nov-2026 11:12:21.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+27-Nov-2026 11:12:21.604 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+27-Nov-2026 11:12:21.605 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 11:12:21.606 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\alaukikinternship\day-27\loginservlet\tomcat9
+27-Nov-2026 11:12:21.607 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\alaukikinternship\day-27\loginservlet\tomcat9\temp
+27-Nov-2026 11:12:21.652 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\jdk-24\bin;C:\gradle-9.3.1\bin;C:\MinGW\bin;C:\graalvm-jdk-21.0.7+8.1\bin;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Git\cmd;E:\nodejs\;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\sufiy\AppData\Local\Microsoft\WindowsApps;C:\jdk-24\bin;C:\Users\sufiy\AppData\Local\Programs\Microsoft VS Code\bin;C:\gradle-9.3.1\bin;C:\MinGW\bin;C:\graalvm-jdk-21.0.7+8.1\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.2\bin;C:\Users\sufiy\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\sufiy\AppData\Roaming\npm;.]
+27-Nov-2026 11:12:22.691 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+27-Nov-2026 11:12:22.748 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1999] milliseconds
+27-Nov-2026 11:12:22.913 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Nov-2026 11:12:22.915 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+27-Nov-2026 11:12:22.934 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\classes]
+27-Nov-2026 11:12:23.685 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\classes] has finished in [748] ms
+27-Nov-2026 11:12:23.687 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\docs]
+27-Nov-2026 11:12:23.833 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\docs] has finished in [147] ms
+27-Nov-2026 11:12:23.834 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\examples]
+27-Nov-2026 11:12:26.765 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\examples] has finished in [2,931] ms
+27-Nov-2026 11:12:26.766 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\host-manager]
+27-Nov-2026 11:12:27.020 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\host-manager] has finished in [253] ms
+27-Nov-2026 11:12:27.020 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\lib]
+27-Nov-2026 11:12:27.089 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\lib] has finished in [68] ms
+27-Nov-2026 11:12:27.090 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\manager]
+27-Nov-2026 11:12:27.261 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\manager] has finished in [171] ms
+27-Nov-2026 11:12:27.262 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\ROOT]
+27-Nov-2026 11:12:27.337 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\alaukikinternship\day-27\loginservlet\tomcat9\webapps\ROOT] has finished in [75] ms
+27-Nov-2026 11:12:27.360 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+27-Nov-2026 11:12:27.442 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [4685] milliseconds
