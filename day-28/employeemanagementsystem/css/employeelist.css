@@ -1,0 +1,61 @@
+
+.employee-list-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.employee-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.employee-list-header h5 {
+    margin: 0;
+    font-weight: 600;
+    color: #333333;
+}
+
+.search-box {
+    position: relative;
+    width: 260px;
+}
+
+.search-box i {
+    position: absolute;
+    top: 11px;
+    left: 12px;
+    color: #777777;
+}
+
+.search-box input {
+    padding-left: 35px;
+    border-radius: 7px;
+}
+
+.table thead th {
+    background: #f5f6fa;
+    color: #444444;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 14px 12px;
+    vertical-align: middle;
+}
+
+@media (max-width: 576px) {
+    .search-box {
+        width: 100%;
+    }
+
+    .employee-list-card {
+        padding: 15px;
+    }
+}
