@@ -1,0 +1,228 @@
+6. Merge branch
+Day 30 — Git & GitHub
+1. Theory
+1. What is Git?
+Git is a Version Control System (VCS) used to track changes in source code. It helps developers manage and maintain different versions of a project.
+
+2. What is a Repository?
+A repository (repo) is a storage location where project files and their version history are stored.
+
+Types:
+
+Local Repository – Stored on our computer.
+
+Remote Repository – Stored on GitHub or another online platform.
+
+3. What is a Commit?
+A commit is a snapshot of changes made to a project. It saves changes with a message describing what was modified.
+
+Example:
+
+git commit -m "Added login functionality"
+
+4. What is a Branch?
+A branch is a separate version of the project where developers can work on new features without affecting the main code.
+
+Example:
+
+git branch feature-login
+
+5. What is Merge?
+Merge is used to combine changes from one branch into another branch.
+
+Example:
+
+git merge feature-login
+
+6. What is Pull?
+Pull is used to download the latest changes from a remote repository and merge them into the current local branch.
+
+Example:
+
+git pull origin main
+
+7. What is Push?
+Push is used to upload local commits to a remote repository like GitHub.
+
+Example:
+
+git push origin main
+
+8. What is Pull Request (PR)?
+A Pull Request is a request to merge changes from one branch into another branch on GitHub. It allows team members to review the code before merging.
+
+9. What is .gitignore?
+.gitignore is a file used to specify which files and folders Git should ignore. These files are not tracked by Git.
+
+Example:
+
+*.class
+*.log
+target/
+.env
+2. Practical — Git & GitHub Workflow
+Objective: To create a GitHub repository, upload a project, create a feature branch, make changes, create a Pull Request, and merge the branch.
+
+Step 1: Create GitHub Repository
+Open GitHub.
+
+Login to your GitHub account.
+
+Click on the New Repository option.
+
+Enter repository name (e.g., Day30-Git-GitHub).
+
+Select Public or Private.
+
+Click Create Repository.
+
+Step 2: Push Project to GitHub
+Open the terminal inside your project folder and execute:
+
+git init
+
+git add .
+
+git commit -m "Initial project commit"
+
+git branch -M main
+
+git remote add origin https://github.com/USERNAME/Day30-Git-GitHub.git
+
+git push -u origin main
+
+Explanation:
+
+git init – Initializes Git.
+
+git add . – Adds all project files.
+
+git commit – Saves changes.
+
+git branch -M main – Renames the branch to main.
+
+git remote add origin – Connects the GitHub repository.
+
+git push – Uploads the project to GitHub.
+
+Step 3: Create Feature Branch
+git checkout -b feature-login
+
+This creates a new branch named feature-login and switches to it.
+
+Step 4: Make Changes
+Make some changes to your project, such as adding a login page or updating an existing feature.
+
+Then execute:
+
+git add .
+
+git commit -m "Added login feature"
+
+git push -u origin feature-login
+
+Step 5: Create Pull Request
+Open your GitHub repository.
+
+Click on the Pull Requests tab.
+
+Click New Pull Request.
+
+Select main as the base branch.
+
+Select feature-login as the compare branch.
+
+Add a title and description.
+
+Click Create Pull Request.
+
+Step 6: Merge Feature Branch
+Open the created Pull Request.
+
+Review the changes.
+
+Click Merge Pull Request.
+
+Click Confirm Merge.
+
+Now the feature branch changes are successfully merged into the main branch.
+
+Step 7: Update Local Repository
+git checkout main
+
+git pull origin main
+
+This updates the local main branch with the latest changes from GitHub.
+
+3. Important Git Commands
+Command
+
+Purpose
+
+git init
+
+Initialize repository
+
+git status
+
+Check file status
+
+git add .
+
+Stage all changes
+
+git commit -m "message"
+
+Save changes
+
+git branch
+
+Show branches
+
+git checkout -b branch-name
+
+Create and switch branch
+
+git merge branch-name
+
+Merge branch
+
+git pull
+
+Download and merge changes
+
+git push
+
+Upload changes
+
+git log
+
+Show commit history
+
+git clone URL
+
+Copy remote repository
+
+git remote -v
+
+Show remote URLs
+
+4. Practical Workflow Diagram
+Create GitHub Repository
+
+Push Project to Main Branch
+
+Create Feature Branch
+
+Make Changes & Commit
+
+Push Feature Branch
+
+Create Pull Request
+
+Review & Merge into Main
+
+5. Expected Outcome
+Successfully created a GitHub repository, uploaded the project, created a feature branch, made changes, committed and pushed the changes, created a Pull Request, and merged the feature branch into the main branch.
+
+Conclusion: Git and GitHub help developers track code changes, manage project versions, collaborate with team members, and maintain projects efficiently.
